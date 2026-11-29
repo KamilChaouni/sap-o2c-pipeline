@@ -1,6 +1,6 @@
 # Pipeline SAP Order-to-Cash
 
-Projet d'autoformation : une pipeline data complète, de données SAP jusqu'à un tableau de bord, avec uniquement des outils gratuits.
+Projet d'autoformation : une pipeline data complète, de données SAP jusqu'à un tableau de bord.
 
 ## Objectif
 
